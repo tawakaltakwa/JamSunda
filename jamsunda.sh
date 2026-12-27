@@ -40,7 +40,7 @@ case "$(date +%H)" in
     ngaranjam="Lingsir Ngulon"
     ;;
     14 )
-    ngaranjam="Kalangkang Satungtung"
+    ngaranjam="Kalangkang Satangtung"
     ;;
     15 )
     ngaranjam="Méngok"
